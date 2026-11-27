@@ -1,0 +1,124 @@
+@keyframes saji-intro {
+  from {
+    opacity: 0.8;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes saji-dialog-in {
+  from {
+    opacity: 0.8;
+    transform: translateY(6px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes saji-nav-in {
+  from {
+    opacity: 0.8;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html[data-motion="on"] [data-reveal="pending"] {
+    opacity: 0;
+  }
+
+  html[data-motion="on"] .hero-copy {
+    animation: saji-intro 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+
+  html[data-motion="on"] .hero-visual {
+    animation: saji-intro 560ms cubic-bezier(0.22, 1, 0.36, 1) 70ms both;
+  }
+
+  html[data-motion="on"] .contact-dialog[open],
+  html[data-motion="on"] .gallery-dialog[open] {
+    animation: saji-dialog-in 190ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  html[data-motion="on"] .gallery-stage img {
+    opacity: 0;
+    transition: opacity 200ms ease-out;
+  }
+
+  html[data-motion="on"] .gallery-stage img[data-loaded="true"] {
+    opacity: 1;
+  }
+
+  .button,
+  .menu-order,
+  .gallery-browse,
+  .gallery-control {
+    transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .menu-order,
+  .gallery-browse,
+  .gallery-control {
+    transition:
+      background-color 180ms ease-out,
+      transform 180ms ease-out;
+  }
+
+  .menu-order:active,
+  .gallery-browse:active,
+  .gallery-control:active {
+    transform: translateY(1px);
+  }
+
+  @media (max-width: 800px) {
+    html[data-motion="on"] .primary-nav[data-open="true"] {
+      animation: saji-nav-in 160ms ease-out;
+    }
+  }
+
+  @media (pointer: coarse), (max-width: 620px) {
+    html[data-motion="on"] .hero-copy,
+    html[data-motion="on"] .hero-visual {
+      animation-duration: 340ms;
+      animation-delay: 0ms;
+    }
+  }
+}
+
+@media (hover: none), (pointer: coarse), (prefers-reduced-motion: reduce) {
+  .button:hover {
+    transform: none;
+  }
+  .menu-card:hover .menu-image-wrap img,
+  .gallery-photo:hover img {
+    transform: none;
+  }
+  .hero-dish-note:hover {
+    transform: rotate(-4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  [data-reveal="pending"] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@media print {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

@@ -1,0 +1,51 @@
+export const galleryPhotos = [
+  {
+    id: "meja",
+    src: "/images/food/meja-nusantara.webp",
+    alt: "Beragam hidangan Nusantara dan sambal tersaji di meja kayu",
+    caption: "Satu meja, banyak rasa.",
+    position: "center",
+  },
+  {
+    id: "sate",
+    src: "/images/food/sate-detail.webp",
+    alt: "Sate ayam panggang dengan irisan mentimun dan saus",
+    caption: "Yang gurih dari panggangan.",
+    position: "60% center",
+  },
+  {
+    id: "mie",
+    src: "/images/food/mie-jawa.webp",
+    alt: "Mie goreng dengan ayam, sayuran, kerupuk, dan mentimun",
+    caption: "Bumbu yang terasa akrab.",
+    position: "center",
+  },
+  {
+    id: "nasi",
+    src: "/images/food/nasi-goreng.webp",
+    alt: "Nasi goreng lengkap dengan telur mata sapi dan ayam renyah",
+    caption: "Sepiring teman makan siang.",
+    position: "center",
+  },
+  {
+    id: "teh",
+    src: "/images/food/es-teh.webp",
+    alt: "Segelas es teh dengan cahaya matahari di atas meja",
+    caption: "Jeda yang menyegarkan.",
+    position: "center 60%",
+  },
+  {
+    id: "sambal",
+    src: "/images/food/sajian-sate.webp",
+    alt: "Sate, sayuran, dan pilihan sambal dalam sajian bersama",
+    caption: "Pelengkap kecil, rasa yang lengkap.",
+    position: "60% 45%",
+  },
+  {
+    id: "bersama",
+    src: "/images/food/nasi-rempah.webp",
+    alt: "Sepiring nasi goreng disajikan di antara lauk dan hidangan lain",
+    caption: "Lebih hangat kalau dibagi.",
+    position: "center 25%",
+  },
+];

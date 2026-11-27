@@ -1,0 +1,16 @@
+{
+  "name": "Saji",
+  "wordmark": "saji.",
+  "description": "Masakan Nusantara, sepiring rasa rumahan. Jelajahi menu Saji dan kirim permintaan pesanan langsung melalui WhatsApp. Demo Inxora Kuliner Free.",
+  "locale": "id-ID",
+  "demo": true,
+  "whatsapp": "",
+  "email": "",
+  "address": "",
+  "city": "Yogyakarta",
+  "mapsUrl": "",
+  "openingHours": [
+    { "days": "Senin - Jumat", "hours": "10.00 - 21.00" },
+    { "days": "Sabtu - Minggu", "hours": "09.00 - 22.00" }
+  ]
+}
